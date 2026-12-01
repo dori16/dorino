@@ -410,10 +410,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VavooLive.png",
-    "fileHash": "sha256-c7a7285b926da3e9f173c00614f3c64d07dfa341fd12647c015bdcc46ea264a1",
+    "fileHash": "sha256-5d98159b42ca110c527df4805d039e76b5608589cf7deb4ed9afaaf63806c4e6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 224886,
+    "fileSize": 256573,
     "status": 1,
     "language": "it",
     "authors": [
@@ -422,9 +422,9 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 13,
+    "version": 16,
     "internalName": "PriSynxLive",
-    "description": "PriSynx Live: TV in diretta Vavoo (nazioni selezionabili, EPG Italia), HTSport (canali Sky/DAZN IT e sport live), ZLive (canali live per categoria + Italia), SportzX e Partite.cc.",
+    "description": "PriSynx Live: TV in diretta Vavoo, HTSport, ZLive, SportzX, Partite.cc, StreamFree e FCTV33.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynxLive.cs3",
     "name": "PriSynxLive"
   },
