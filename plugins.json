@@ -386,10 +386,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-053096f697a3396a9990b37a08bc6086a89f521a0c7747a83bcc7c827e537d7e",
+    "fileHash": "sha256-bc1476fa4c134f4d3e6d22eb1d46a6b276fe5a2d5d39ea890eecd0d303a0d319",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 577083,
+    "fileSize": 577529,
     "status": 1,
     "language": "it",
     "authors": [
@@ -402,7 +402,7 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 36,
+    "version": 37,
     "internalName": "PriSynx",
     "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Real Time, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
@@ -430,10 +430,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/RaiPlay.png",
-    "fileHash": "sha256-1cb562f903410af90a585d425ae567b4fc66ee6cedaa1cd52ea378d0a0342029",
+    "fileHash": "sha256-8ad89a2c6eeda029538f7bd20152becd8298c1b59ad6dcea38a59d7f400f0a2e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 25893,
+    "fileSize": 26442,
     "status": 1,
     "language": "it",
     "authors": [
@@ -444,7 +444,7 @@
       "TvSeries",
       "Live"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "RaiPlay",
     "description": "RaiPlay: film, serie TV, documentari e dirette Rai (catalogo ufficiale, senza DRM). Disponibile solo da Italia/Europa.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/RaiPlay.cs3",
