@@ -303,10 +303,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/MovyITA.png",
-    "fileHash": "sha256-b9a854a644f34dec6bcba41674e4ae7e87e54def8829ab63386cf808c60e813d",
+    "fileHash": "sha256-ba1e95105d1dd1b1ef9def69ccb8e744338d325c9b19b9619a58bb5e6b9b05cb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 208678,
+    "fileSize": 209128,
     "status": 1,
     "language": "it",
     "authors": [
@@ -316,7 +316,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "MovyITA",
     "description": "MovyITA: film e serie TV con sorgenti VixSrc.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/MovyITA.cs3",
@@ -386,10 +386,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-bc1476fa4c134f4d3e6d22eb1d46a6b276fe5a2d5d39ea890eecd0d303a0d319",
+    "fileHash": "sha256-611736aab6e1363f6fd56cb2ee1ce5570a8a4583f444c50830f5a3541cfb0595",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 577529,
+    "fileSize": 577894,
     "status": 1,
     "language": "it",
     "authors": [
@@ -402,7 +402,7 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 37,
+    "version": 38,
     "internalName": "PriSynx",
     "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Real Time, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
@@ -410,10 +410,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VavooLive.png",
-    "fileHash": "sha256-5d98159b42ca110c527df4805d039e76b5608589cf7deb4ed9afaaf63806c4e6",
+    "fileHash": "sha256-7043a653be40a357275fd0ed0842333924c6b4c552d8ae7458ecc353de64a7eb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 256573,
+    "fileSize": 232042,
     "status": 1,
     "language": "it",
     "authors": [
@@ -422,9 +422,9 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "PriSynxLive",
-    "description": "PriSynx Live: TV in diretta Vavoo, HTSport, ZLive, SportzX, Partite.cc, StreamFree e FCTV33.",
+    "description": "PriSynx Live: TV in diretta Vavoo, HTSport, SportzX, Partite.cc, StreamFree e FCTV33.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynxLive.cs3",
     "name": "PriSynxLive"
   },
