@@ -302,6 +302,28 @@
     "name": "KissKH"
   },
   {
+    "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Mediaset.png",
+    "fileHash": "sha256-0b1bfa2b0fa7f93e6a7d326bc9522d150697a977304cbee327c8df6ed473727d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+    "fileSize": 272651,
+    "status": 1,
+    "language": "it",
+    "authors": [
+      "PriSynx"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "version": 4,
+    "internalName": "Mediaset",
+    "description": "Mediaset Infinity e WittyTV: dirette TV, programmi, fiction, film e clip (Widevine nativo, flussi in chiaro e fallback EasyProxy opzionale).",
+    "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Mediaset.cs3",
+    "name": "Mediaset"
+  },
+  {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/MovyITA.png",
     "fileHash": "sha256-ba1e95105d1dd1b1ef9def69ccb8e744338d325c9b19b9619a58bb5e6b9b05cb",
     "apiVersion": 1,
@@ -386,10 +408,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-611736aab6e1363f6fd56cb2ee1ce5570a8a4583f444c50830f5a3541cfb0595",
+    "fileHash": "sha256-cbcd2ded2cd814a365cc4604c6029857d0c09807e8c50d61a3054e531d423acd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 577894,
+    "fileSize": 668671,
     "status": 1,
     "language": "it",
     "authors": [
@@ -402,9 +424,9 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 38,
+    "version": 43,
     "internalName": "PriSynx",
-    "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Real Time, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
+    "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay, Mediaset, Real Time e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Real Time, Mediaset & WittyTV, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
     "name": "PriSynx"
   },
