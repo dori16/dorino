@@ -303,10 +303,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Mediaset.png",
-    "fileHash": "sha256-0b1bfa2b0fa7f93e6a7d326bc9522d150697a977304cbee327c8df6ed473727d",
+    "fileHash": "sha256-8c5663dccf7d61c7db5fdce766ea8c4075c2fc695aa7c0d2f6ed957405d51cc7",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 272651,
+    "fileSize": 313265,
     "status": 1,
     "language": "it",
     "authors": [
@@ -317,9 +317,9 @@
       "TvSeries",
       "Live"
     ],
-    "version": 4,
+    "version": 10,
     "internalName": "Mediaset",
-    "description": "Mediaset Infinity e WittyTV: dirette TV, programmi, fiction, film e clip (Widevine nativo, flussi in chiaro e fallback EasyProxy opzionale).",
+    "description": "Mediaset Infinity e WittyTV: dirette TV (clear DASH + Widevine), programmi, fiction, film e clip fino a 1080p con sottotitoli, QR login opzionale per SVOD e fallback EasyProxy.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Mediaset.cs3",
     "name": "Mediaset"
   },
@@ -408,10 +408,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-cbcd2ded2cd814a365cc4604c6029857d0c09807e8c50d61a3054e531d423acd",
+    "fileHash": "sha256-eef638fc9f351de3c0b30cbddc3b70f5a651262602de184f7370a2d1e9b26d48",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 668671,
+    "fileSize": 718392,
     "status": 1,
     "language": "it",
     "authors": [
@@ -424,7 +424,7 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 43,
+    "version": 50,
     "internalName": "PriSynx",
     "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay, Mediaset, Real Time e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Real Time, Mediaset & WittyTV, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
