@@ -303,10 +303,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Mediaset.png",
-    "fileHash": "sha256-8c5663dccf7d61c7db5fdce766ea8c4075c2fc695aa7c0d2f6ed957405d51cc7",
+    "fileHash": "sha256-0a9f1bf5647d9a74c0a246f354180f641946cac15e6bcf3b145c71f8ad51e32b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 313265,
+    "fileSize": 317981,
     "status": 1,
     "language": "it",
     "authors": [
@@ -317,7 +317,7 @@
       "TvSeries",
       "Live"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "Mediaset",
     "description": "Mediaset Infinity e WittyTV: dirette TV (clear DASH + Widevine), programmi, fiction, film e clip fino a 1080p con sottotitoli, QR login opzionale per SVOD e fallback EasyProxy.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Mediaset.cs3",
@@ -325,10 +325,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/MovyITA.png",
-    "fileHash": "sha256-ba1e95105d1dd1b1ef9def69ccb8e744338d325c9b19b9619a58bb5e6b9b05cb",
+    "fileHash": "sha256-e0452a6458cf937e18bf9c51ccf452d756a1b412e8502bf7ac0b4ceddcbe63ee",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 209128,
+    "fileSize": 209166,
     "status": 1,
     "language": "it",
     "authors": [
@@ -338,7 +338,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "MovyITA",
     "description": "MovyITA: film e serie TV con sorgenti VixSrc.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/MovyITA.cs3",
@@ -388,10 +388,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-218db58aa1b7b491259aaf29493b39d14a8a9f3021edd6cec8eca12c6b580159",
+    "fileHash": "sha256-85c4bb964b5d6380582a3741ec10cac633b4950427f3703a286d8ea5649254fa",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 210324,
+    "fileSize": 213204,
     "status": 1,
     "language": "it",
     "authors": [
@@ -400,7 +400,7 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "PriSync",
     "description": "PriSync: salva e ripristina con un PIN tutta la configurazione di CloudStream (repository, plugin, impostazioni dei plugin, cronologia, preferiti). I plugin mancanti vengono riscaricati in automatico al riavvio.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSync.cs3",
@@ -408,10 +408,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-eef638fc9f351de3c0b30cbddc3b70f5a651262602de184f7370a2d1e9b26d48",
+    "fileHash": "sha256-ff5cffea4a02625189cd0fdf721af90756b4641173a4d9eb378d23fb52e9a058",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 718392,
+    "fileSize": 739341,
     "status": 1,
     "language": "it",
     "authors": [
@@ -424,7 +424,7 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 50,
+    "version": 54,
     "internalName": "PriSynx",
     "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay, Mediaset, Real Time e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Real Time, Mediaset & WittyTV, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
@@ -585,6 +585,27 @@
     "description": "Vavoo Live: canali TV in diretta (Italia di default, altre nazioni selezionabili da PriSynx) con copertine TvVoo.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/VavooLive.cs3",
     "name": "VavooLive"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/DualSync.png",
+    "fileHash": "sha256-7eda75e630cf8128bf2d0dc65e896f8d85fde90d230647fae0f816ef70d8f220",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+    "fileSize": 221153,
+    "status": 1,
+    "language": "it",
+    "authors": [
+      "PriSynx"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "VidFastTest",
+    "description": "VidFastTest (sperimentale): estrazione diretta vidfast.vc tramite WebView + selettore server opzionale e diagnostica.",
+    "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/VidFastTest.cs3",
+    "name": "VidFastTest"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VidxGo.png",
