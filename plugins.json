@@ -408,10 +408,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-93a9948d6453f03618a0ca770d54f84cf3cb2616b6d92f12c73a5457fe5e7feb",
+    "fileHash": "sha256-4bd40ef2faf6411b3a0c6b008bff1312691b4187c3122d286964e17a90f506bd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 792645,
+    "fileSize": 800165,
     "status": 1,
     "language": "it",
     "authors": [
