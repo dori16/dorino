@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Altadefinizione.png",
-    "fileHash": "sha256-5a9755d091454e304f4e0fdd83d2532dc0470abc4caa4c2f6067a9b8fe5c6d21",
+    "fileHash": "sha256-9b066b3d5b2cfaf73de98b026d44e60d9a4cbed6eede1281ff857db3ad9d2925",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 235798,
+    "fileSize": 235935,
     "status": 1,
     "language": "it",
     "authors": [
@@ -14,7 +14,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Altadefinizione",
     "description": "Altadefinizione: film e serie TV in streaming.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Altadefinizione.cs3",
@@ -195,10 +195,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/DualSync.png",
-    "fileHash": "sha256-ed71d9dd97f9fd273eed59d2bb499dbaecd10860936f3a57b2388448937a6373",
+    "fileHash": "sha256-c5b003053473a97c57917ecb7cb9708d4e940e7ff7d7e151a3961073a618fe35",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 250445,
+    "fileSize": 250674,
     "status": 1,
     "language": "it",
     "authors": [
@@ -208,7 +208,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "DualSync",
     "description": "DualSync: video 4K/FHD con audio ITA sincronizzato.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/DualSync.cs3",
@@ -430,10 +430,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-9f7036941f0e9f16f8db8753be74f4a11c7060f7947db10e77b8d2719a96f406",
+    "fileHash": "sha256-8aa4e48bbf393e04888a1d9b512c67634a8c7f0426ad59b4949a515224a6dd4e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 801976,
+    "fileSize": 802713,
     "status": 1,
     "language": "it",
     "authors": [
@@ -446,7 +446,7 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 57,
+    "version": 59,
     "internalName": "PriSynx",
     "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay, Mediaset, Discovery Channel e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Discovery Channel, Mediaset & WittyTV, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
