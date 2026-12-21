@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Altadefinizione.png",
-    "fileHash": "sha256-3d3e15607a32b1baf8e7c87431039413d080d2168e92edc4820148f715c55ce2",
+    "fileHash": "sha256-8c5709dd70d0d73e7964ec3c3009f3732827d2562c2ccb0ac53a19e47a0e71c3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 245627,
+    "fileSize": 246098,
     "status": 1,
     "language": "it",
     "authors": [
@@ -22,10 +22,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/AnimeSaturn.png",
-    "fileHash": "sha256-9d74b4e744fbeac74c4ddefaff8b2aad0ca5c3ce137fbfde43c446deb26e5c31",
+    "fileHash": "sha256-db2117c0524902ce0fb93c2ec02bf9e5a82f22872c2dd6f1a5e1ebef215a9c03",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 261837,
+    "fileSize": 262297,
     "status": 1,
     "language": "it",
     "authors": [
@@ -131,10 +131,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/CB01.png",
-    "fileHash": "sha256-c16fe76be9aaabbe300797e451b8d2d8a964424401ab0fb4a3713d766c29139c",
+    "fileHash": "sha256-fc1cd39f59eced7361c86b9f04d10c07b2edf180488f8722a63ff12cf430a9a9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 253019,
+    "fileSize": 253537,
     "status": 1,
     "language": "it",
     "authors": [
@@ -144,7 +144,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 10,
     "internalName": "CB01",
     "description": "CB01: film e serie TV in streaming.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/CB01.cs3",
@@ -173,10 +173,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/DiscoveryChannel.png",
-    "fileHash": "sha256-bc86ac593696edaf2620918ce22673c512d00d5d75113301c155e2dbba17a2f1",
+    "fileHash": "sha256-688fd473ceafc53fd55863c25a716c3192b074564241cab3187abc6f317a8181",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 240815,
+    "fileSize": 241256,
     "status": 1,
     "language": "it",
     "authors": [
@@ -195,10 +195,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/DualSync.png",
-    "fileHash": "sha256-2bbe5397879f20dd76fd21d7069e41b50f047b742cc39acde6d23c7e02749735",
+    "fileHash": "sha256-ef949447efb4aeb5777d9a50a5bb7827fba7a0e45e4b34d7497806d81c103de4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 265097,
+    "fileSize": 265653,
     "status": 1,
     "language": "it",
     "authors": [
@@ -216,10 +216,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Eurostreaming.png",
-    "fileHash": "sha256-2e8d8e95e2ae9931d9fde8da45352a85ee3281765b0554cb805b78a10c4fdf4d",
+    "fileHash": "sha256-333da51ecb4ea06f2e4d87ed5ae40e8df31149a38b69769c4c8902c115144718",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 247612,
+    "fileSize": 248089,
     "status": 1,
     "language": "it",
     "authors": [
@@ -229,7 +229,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 10,
     "internalName": "Eurostreaming",
     "description": "Eurostreaming: film e serie TV in streaming.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Eurostreaming.cs3",
@@ -237,10 +237,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Filmez.png",
-    "fileHash": "sha256-656abdab89fc311a102ce3bc53a0d8fecc06a49f7091029407cd87a544cc8dd7",
+    "fileHash": "sha256-fae5cf75fb67b34302dafb5257c4b47c846f93ff13718b1acf2062443f2648e6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 240963,
+    "fileSize": 241449,
     "status": 1,
     "language": "it",
     "authors": [
@@ -249,7 +249,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 6,
+    "version": 9,
     "internalName": "Filmez",
     "description": "Filmez: catalogo film WordPress via MaxStream.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Filmez.cs3",
@@ -257,10 +257,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Guardoserie.png",
-    "fileHash": "sha256-ee5caa819e5b5ba9d8775e6ef58854206a2b2fdc29c8e421d91fe778379ddbb9",
+    "fileHash": "sha256-2aa2a1d3e789fe13b735a369cec0963c07bb9f52f94bdddc580d66925010550e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 266380,
+    "fileSize": 266884,
     "status": 1,
     "language": "it",
     "authors": [
@@ -301,10 +301,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/KissKH.png",
-    "fileHash": "sha256-331c4545d76a0e820e8d47264806468bb1bcd945a5e6af9db529f2dc58c14eda",
+    "fileHash": "sha256-bb065b4d160f537f440432e51abb6552e35376aebde6985c09e19daf67d795c2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 294328,
+    "fileSize": 294807,
     "status": 1,
     "language": "it",
     "authors": [
@@ -325,10 +325,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Mediaset.png",
-    "fileHash": "sha256-ef7abf30d6f7eed74cfcdf25077ef4ca4fdfb8d38d713b139d497e281f9587d1",
+    "fileHash": "sha256-7d5dfb0d64bb3f00be9e075ee555b6c8223563a151cf159ec5ad680f71daa98a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 370994,
+    "fileSize": 371507,
     "status": 1,
     "language": "it",
     "authors": [
@@ -347,10 +347,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/MovyITA.png",
-    "fileHash": "sha256-edd2ea77e3390eedf293843286ba5a49f7416f933b978557a509dcfe33ef4980",
+    "fileHash": "sha256-2d4c0f124a4b26d4cd4db83566a85d7c554d24fd7064b4eff0321f553a7d8fa9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 263203,
+    "fileSize": 263634,
     "status": 1,
     "language": "it",
     "authors": [
@@ -368,10 +368,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/OnlineSerieTV.png",
-    "fileHash": "sha256-a0a15646c52b7e6c991f731ce6a34f177292eb74e65b7a77296781cbd338a72a",
+    "fileHash": "sha256-d0e93e154e37876585a76b95802ac9c26518f59bdf6705aaae2a2f5f137e64d2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 241037,
+    "fileSize": 241559,
     "status": 1,
     "language": "it",
     "authors": [
@@ -381,7 +381,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 9,
     "internalName": "OnlineSerieTV",
     "description": "OnlineSerieTV: film e serie TV WordPress via MaxStream.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/OnlineSerieTV.cs3",
@@ -389,10 +389,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PaCC.png",
-    "fileHash": "sha256-e7e2d8795027bd1ee2439017a1d8673d1924d56eabfc052ee2512ce36da88be7",
+    "fileHash": "sha256-1f9593808a81542d89bb47f0a5b5c9db76ae662cda19ed6bf4731f8c2bcc6ffe",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 251736,
+    "fileSize": 252089,
     "status": 1,
     "language": "it",
     "authors": [
@@ -410,10 +410,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-c795528a09290b3b237890a91600738ffb776b5e90695d1b785ce888c05472f0",
+    "fileHash": "sha256-6a30bc576888b8395688914e2620a486d125a3b4672d80d588800b47f4e7c0d9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 266730,
+    "fileSize": 267258,
     "status": 1,
     "language": "it",
     "authors": [
@@ -430,10 +430,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-94b05faaab67d4ef8b8193096c05192a45011d25344d60537b9604ff4a7bd9be",
+    "fileHash": "sha256-f5875f31d924d4cb485bb81f99708126eed6668f5d64a5039152ec561bc25455",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 820728,
+    "fileSize": 821161,
     "status": 1,
     "language": "it",
     "authors": [
@@ -446,11 +446,31 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 61,
+    "version": 64,
     "internalName": "PriSynx",
     "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay, Mediaset, Discovery Channel e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Discovery Channel, Mediaset & WittyTV, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
     "name": "PriSynx"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
+    "fileHash": "sha256-b49cab884d00dfbc06d1f524efec174664cf8e9c7cb4a2f92785fc7449acf8e9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+    "fileSize": 94651,
+    "status": 1,
+    "language": "it",
+    "authors": [
+      "PriSynx"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 7,
+    "internalName": "PriSynxGames",
+    "description": "PriSynx Games: retro emulazione personale in WebView (NES, SNES, GB, Mega Drive, Neo Geo, Arcade MAME) + categoria cloudstream-games (Ayu CloudStream Games) da repo GitHub (stremiomod/rm) o catalog.json, con salvataggi persistenti e gamepad TV.",
+    "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynxGames.cs3",
+    "name": "PriSynxGames"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VavooLive.png",
@@ -545,10 +565,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Toonitalia.png",
-    "fileHash": "sha256-0b9d0165154858d842585dff1d34999edeace0bd1bac9edc843c5dcd53c797a2",
+    "fileHash": "sha256-862e277ca781b100a8667cab35b035031ee0136a333139568779e697bff04e54",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 260049,
+    "fileSize": 260573,
     "status": 1,
     "language": "it",
     "authors": [
@@ -588,10 +608,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VidFast.png",
-    "fileHash": "sha256-23dd1945543f1f77509594548319b2b5f624e2adfc9ca58275d30d4d8801d55a",
+    "fileHash": "sha256-98e45839e2a9992b52fd5459d472469cc0fc58dd2c51d400ea4749035c1064c4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 274557,
+    "fileSize": 274955,
     "status": 1,
     "language": "it",
     "authors": [
@@ -609,10 +629,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VidxGo.png",
-    "fileHash": "sha256-c311222d107c6fa678dd3e8c523debeb32ef805a32e447e281553c9521c9e98d",
+    "fileHash": "sha256-7c614bbad9de27ccdb66c113d932604747703d345498a527a14a78fceef8ccfe",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 248517,
+    "fileSize": 248913,
     "status": 1,
     "language": "it",
     "authors": [
@@ -630,10 +650,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VixSrc.png",
-    "fileHash": "sha256-f70b64a1d37b25332aa15b969c2bc14bdc684b54cf864a9ad549103b8779b636",
+    "fileHash": "sha256-7bec1f81ec0d095b25ddc4e23686ffe9adee53f3280601895c66cf4591f59dbd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 247560,
+    "fileSize": 248022,
     "status": 1,
     "language": "it",
     "authors": [
