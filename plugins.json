@@ -454,10 +454,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-b49cab884d00dfbc06d1f524efec174664cf8e9c7cb4a2f92785fc7449acf8e9",
+    "fileHash": "sha256-6ca25588f508d9574254f6a1d9351f20814d82c284cf40c5b88a95131cf63f1a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 94651,
+    "fileSize": 97049,
     "status": 1,
     "language": "it",
     "authors": [
@@ -466,9 +466,9 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 7,
+    "version": 9,
     "internalName": "PriSynxGames",
-    "description": "PriSynx Games: retro emulazione personale in WebView (NES, SNES, GB, Mega Drive, Neo Geo, Arcade MAME) + categoria cloudstream-games (Ayu CloudStream Games) da repo GitHub (stremiomod/rm) o catalog.json, con salvataggi persistenti e gamepad TV.",
+    "description": "PriSynx Games: retro emulazione personale in WebView (NES, SNES, N64, GB, Mega Drive, Neo Geo, Arcade MAME) + categoria cloudstream-games (Ayu CloudStream Games) da repo GitHub pubblico o privato (stremiomod/rm) o catalog.json, con salvataggi persistenti e gamepad TV.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynxGames.cs3",
     "name": "PriSynxGames"
   },
