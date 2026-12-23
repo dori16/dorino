@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Altadefinizione.png",
-    "fileHash": "sha256-8c5709dd70d0d73e7964ec3c3009f3732827d2562c2ccb0ac53a19e47a0e71c3",
+    "fileHash": "sha256-5d53961b4dd03332dcdcc937141a014437c27f07d09bc26a2a1f32752db99768",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 246098,
+    "fileSize": 246526,
     "status": 1,
     "language": "it",
     "authors": [
@@ -22,10 +22,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/AnimeSaturn.png",
-    "fileHash": "sha256-db2117c0524902ce0fb93c2ec02bf9e5a82f22872c2dd6f1a5e1ebef215a9c03",
+    "fileHash": "sha256-3bc90218d358f4e675cec38940c7523b0c81cb6532b7f05eaf0411c597acb5ec",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 262297,
+    "fileSize": 262786,
     "status": 1,
     "language": "it",
     "authors": [
@@ -131,10 +131,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/CB01.png",
-    "fileHash": "sha256-fc1cd39f59eced7361c86b9f04d10c07b2edf180488f8722a63ff12cf430a9a9",
+    "fileHash": "sha256-f178b809e123b7ee5181b9a9698efba6e0df72c136f637282eb6eb6579dba301",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 253537,
+    "fileSize": 254092,
     "status": 1,
     "language": "it",
     "authors": [
@@ -173,10 +173,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/DiscoveryChannel.png",
-    "fileHash": "sha256-688fd473ceafc53fd55863c25a716c3192b074564241cab3187abc6f317a8181",
+    "fileHash": "sha256-5f730618a7769efce6b644673512a722a5dd1432e1d01724dcb85a4f790ed033",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 241256,
+    "fileSize": 241753,
     "status": 1,
     "language": "it",
     "authors": [
@@ -187,7 +187,7 @@
       "Live",
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "DiscoveryChannel",
     "description": "Discovery Channel: Real Time, NOVE, DMAX, Food Network e HGTV, programmi e serie TV dei canali Discovery Italia.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/DiscoveryChannel.cs3",
@@ -195,10 +195,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/DualSync.png",
-    "fileHash": "sha256-ef949447efb4aeb5777d9a50a5bb7827fba7a0e45e4b34d7497806d81c103de4",
+    "fileHash": "sha256-df1f60aa617fe2ee8af8626b7b694aa47046daa69ee91d240a1a690422e5625f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 265653,
+    "fileSize": 266105,
     "status": 1,
     "language": "it",
     "authors": [
@@ -216,10 +216,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Eurostreaming.png",
-    "fileHash": "sha256-333da51ecb4ea06f2e4d87ed5ae40e8df31149a38b69769c4c8902c115144718",
+    "fileHash": "sha256-9bef889660b03a9bfb926140b35086338c4ef176a69f278b8f742db252a8fc70",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 248089,
+    "fileSize": 248493,
     "status": 1,
     "language": "it",
     "authors": [
@@ -237,10 +237,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Filmez.png",
-    "fileHash": "sha256-fae5cf75fb67b34302dafb5257c4b47c846f93ff13718b1acf2062443f2648e6",
+    "fileHash": "sha256-862df54128e746d28611503f686bc88eada4680d0c8c4edf3e8f7f0c5429c513",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 241449,
+    "fileSize": 241872,
     "status": 1,
     "language": "it",
     "authors": [
@@ -257,10 +257,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Guardoserie.png",
-    "fileHash": "sha256-2aa2a1d3e789fe13b735a369cec0963c07bb9f52f94bdddc580d66925010550e",
+    "fileHash": "sha256-e4ae12c702a8c08c6b71eb471ca867055f4208d31a2fdff5e193337822761d0d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 266884,
+    "fileSize": 267312,
     "status": 1,
     "language": "it",
     "authors": [
@@ -301,10 +301,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/KissKH.png",
-    "fileHash": "sha256-bb065b4d160f537f440432e51abb6552e35376aebde6985c09e19daf67d795c2",
+    "fileHash": "sha256-3cc84e430da1e1757b6cdcc2338686010f226e2084a32eaf6cee704e6b0fbe20",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 294807,
+    "fileSize": 295223,
     "status": 1,
     "language": "it",
     "authors": [
@@ -325,10 +325,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Mediaset.png",
-    "fileHash": "sha256-7d5dfb0d64bb3f00be9e075ee555b6c8223563a151cf159ec5ad680f71daa98a",
+    "fileHash": "sha256-d40ab279909e11301fb02db92eb0605850a3904fae54bb5c24c951144f9c7fa5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 371507,
+    "fileSize": 373407,
     "status": 1,
     "language": "it",
     "authors": [
@@ -339,7 +339,7 @@
       "TvSeries",
       "Live"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "Mediaset",
     "description": "Mediaset Infinity e WittyTV: dirette TV (clear DASH + Widevine), programmi, fiction, film e clip fino a 1080p con sottotitoli, QR login opzionale per SVOD e fallback EasyProxy.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Mediaset.cs3",
@@ -347,10 +347,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/MovyITA.png",
-    "fileHash": "sha256-2d4c0f124a4b26d4cd4db83566a85d7c554d24fd7064b4eff0321f553a7d8fa9",
+    "fileHash": "sha256-27d39a0eaa9321634ca6dc57c744208b5535f726c7d0086c8663458ebc81ba87",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 263634,
+    "fileSize": 264031,
     "status": 1,
     "language": "it",
     "authors": [
@@ -368,10 +368,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/OnlineSerieTV.png",
-    "fileHash": "sha256-d0e93e154e37876585a76b95802ac9c26518f59bdf6705aaae2a2f5f137e64d2",
+    "fileHash": "sha256-b93bb415d8466d3238633daf7bc0e542383d26b7a9e7b3ac699dabf48e4b4ee6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 241559,
+    "fileSize": 241900,
     "status": 1,
     "language": "it",
     "authors": [
@@ -389,10 +389,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PaCC.png",
-    "fileHash": "sha256-1f9593808a81542d89bb47f0a5b5c9db76ae662cda19ed6bf4731f8c2bcc6ffe",
+    "fileHash": "sha256-e4a3722ea92a58bf898f1ff3caf1f06a3a63dec83a9a9a6e17d7e2f6b9451295",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 252089,
+    "fileSize": 252568,
     "status": 1,
     "language": "it",
     "authors": [
@@ -410,10 +410,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-6a30bc576888b8395688914e2620a486d125a3b4672d80d588800b47f4e7c0d9",
+    "fileHash": "sha256-c638f0e681dcea4c1123880c76ea2bfbb0960b0fa92c4b048ddfac138db30a41",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 267258,
+    "fileSize": 267721,
     "status": 1,
     "language": "it",
     "authors": [
@@ -430,10 +430,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-f5875f31d924d4cb485bb81f99708126eed6668f5d64a5039152ec561bc25455",
+    "fileHash": "sha256-09164602432e4f18c9b18d825e6de7d07146fdddfd737d36f384dc563681bc55",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 821161,
+    "fileSize": 833696,
     "status": 1,
     "language": "it",
     "authors": [
@@ -446,7 +446,7 @@
       "AsianDrama",
       "Live"
     ],
-    "version": 64,
+    "version": 65,
     "internalName": "PriSynx",
     "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay, Mediaset, Discovery Channel e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Discovery Channel, Mediaset & WittyTV, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
@@ -494,10 +494,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/RaiPlay.png",
-    "fileHash": "sha256-8ad89a2c6eeda029538f7bd20152becd8298c1b59ad6dcea38a59d7f400f0a2e",
+    "fileHash": "sha256-842bdb1279b7a69f850ba1b3f38965b303cd54e40ef0cb09bfd3ef19a58dc65f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 26442,
+    "fileSize": 40611,
     "status": 1,
     "language": "it",
     "authors": [
@@ -508,7 +508,7 @@
       "TvSeries",
       "Live"
     ],
-    "version": 4,
+    "version": 6,
     "internalName": "RaiPlay",
     "description": "RaiPlay: film, serie TV, documentari e dirette Rai (catalogo ufficiale, senza DRM). Disponibile solo da Italia/Europa.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/RaiPlay.cs3",
@@ -565,10 +565,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Toonitalia.png",
-    "fileHash": "sha256-862e277ca781b100a8667cab35b035031ee0136a333139568779e697bff04e54",
+    "fileHash": "sha256-a89fdeb2a0bf534aa8c5b778508caefa7f5a63ff281470d26560b65f80ea8a9a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 260573,
+    "fileSize": 261031,
     "status": 1,
     "language": "it",
     "authors": [
@@ -608,10 +608,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VidFast.png",
-    "fileHash": "sha256-98e45839e2a9992b52fd5459d472469cc0fc58dd2c51d400ea4749035c1064c4",
+    "fileHash": "sha256-04547a5a25a845761ba39d8ce1ff20f815794e77185e0f8387d3bd6925202d4d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 274955,
+    "fileSize": 275388,
     "status": 1,
     "language": "it",
     "authors": [
@@ -629,10 +629,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VidxGo.png",
-    "fileHash": "sha256-7c614bbad9de27ccdb66c113d932604747703d345498a527a14a78fceef8ccfe",
+    "fileHash": "sha256-91a8ac261f05c15e5e5e084d0a5cb9b91b008cdb177252fbe894fa9165d7f353",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 248913,
+    "fileSize": 250046,
     "status": 1,
     "language": "it",
     "authors": [
@@ -642,7 +642,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "VidxGo",
     "description": "VidxGo: film e serie TV (IMDb) con flussi HLS fino a 4K.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/VidxGo.cs3",
@@ -650,10 +650,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VixSrc.png",
-    "fileHash": "sha256-7bec1f81ec0d095b25ddc4e23686ffe9adee53f3280601895c66cf4591f59dbd",
+    "fileHash": "sha256-3f91dfce448b56d93b6773adb0978025ffaeaa511de3191e7ccced28556958d3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 248022,
+    "fileSize": 248435,
     "status": 1,
     "language": "it",
     "authors": [
