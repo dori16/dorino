@@ -454,10 +454,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-9fbede6c27372ad1a72e77a7578a5d2bd42d0e53abe4972fa52cdccb347fd310",
+    "fileHash": "sha256-bbf4d7dcc1acb648626861034a09a00eee2a220e4feb34a6ca13f74568df08b1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
-    "fileSize": 169926,
+    "fileSize": 175855,
     "status": 1,
     "language": "it",
     "authors": [
@@ -466,7 +466,7 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "PriSynxGames",
     "description": "PriSynx Games: retro emulazione personale (motore nativo libretro con comandi touch, menu pausa, 3 slot di salvataggio e salvataggio automatico) (NES, SNES, N64, GB, Mega Drive, Neo Geo, Arcade MAME) + categoria cloudstream-games (Ayu CloudStream Games) da repo GitHub pubblico o privato (stremiomod/rm) o catalog.json, con salvataggi persistenti e gamepad TV.",
     "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynxGames.cs3",
